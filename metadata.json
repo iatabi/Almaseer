@@ -1,0 +1,6 @@
+{
+  "name": "ركب الأحرار",
+  "description": "خارطة تفاعلية ذكية تتبع محطات مسار الإمام الحسين عليه السلام من المدينة المنورة إلى كربلاء المقدسة مع ميزة التركيز والزوم المتضاعف المخصص للمحطات والأحداث التاريخية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
